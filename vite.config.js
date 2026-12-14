@@ -12,6 +12,9 @@ export default defineConfig({
                 bunny('Instrument Sans', {
                     weights: [400, 500, 600],
                 }),
+                bunny('Playfair Display', { weights: [500] }),
+                bunny('Raleway', { weights: [400] }),
+                bunny('Red Hat Mono', { weights: [500] }),
             ],
         }),
         tailwindcss(),
