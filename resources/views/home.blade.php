@@ -6,9 +6,23 @@
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <title>Clínica Bella Derm</title>
 
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=chat" />
+
+        <style>
+            .material-symbols-outlined {
+                font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+            }
+        </style>
+
         @vite(['resources/css/app.css'])
     </head>
     <body>
-
+        <main class="">
+            @include('containers.banner')
+        </main>
     </body>
 </html>
