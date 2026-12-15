@@ -116,4 +116,32 @@ return [
             ],
         ],
     ],
+
+    'benefits' => [
+        'subtitle' => 'Por que a Bella Derm',
+        'title' => 'Segurança clínica e<br>atenção em cada etapa',
+
+        'items' => [
+            [
+                'icon' => 'format_list_bulleted',
+                'title' => 'Protocolo personalizado',
+                'description' => 'Não trabalhamos com "pacote fechado". Cada combinação de sessões é desenhada conforme a resposta da sua pele.',
+            ],
+            [
+                'icon' => 'medical_services',
+                'title' => 'Profissionais registrados',
+                'description' => 'Biomédica esteta (CRBM-1) e fisioterapeuta dermatofuncional (CREFITO-3) com registros visíveis e atuação direta.',
+            ],
+            [
+                'icon' => 'meeting_room',
+                'title' => 'Ambiente reservado',
+                'description' => 'Salas climatizadas, atendimento com hora marcada e discrição total do início ao fim da sua visita.',
+            ],
+            [
+                'icon' => 'bolt',
+                'title' => 'Agendamento rápido',
+                'description' => 'Atendimento humanizado pelo WhatsApp com retorno e confirmação de horário em até 2 horas úteis.',
+            ],
+        ],
+    ],
 ];
