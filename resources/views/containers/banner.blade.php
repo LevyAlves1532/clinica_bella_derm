@@ -1,5 +1,5 @@
 <section class="bg-[#d9d0c6] px-4 py-8 sm:px-8 sm:py-12 lg:px-12 lg:py-16" aria-labelledby="banner-title">
-    <div class="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(360px,1fr)] lg:gap-16">
+    <div class="mx-auto grid w-full max-w-7xl items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(360px,1fr)] lg:gap-16">
         <div class="max-w-xl">
             @component('components.tag')
                 {{ config('data.banner.tag') }}

@@ -1,5 +1,5 @@
-<section class="bg-[#e4eceb]" aria-labelledby="about-title">
-    <div class="mb-8 border-b border-primary/10 p-4 sm:px-8lg:px-12">
+<section id="sobre" class="bg-[#e4eceb]" aria-labelledby="about-title">
+    <div id="diferenciais" class="mb-8 border-b border-primary/10 p-4 sm:px-8lg:px-12">
         <div class="mx-auto max-w-7xl grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             @foreach (config('data.about.infos') as $info)
                 @component('components.info-item', [

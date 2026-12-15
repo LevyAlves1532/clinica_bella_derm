@@ -6,7 +6,7 @@
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
         <title>Clínica Bella Derm</title>
 
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=chat,verified,tune,lock,schedule,face_3,auto_fix_high,spa,water_drop,sunny,accessibility_new,visibility,clinical_notes" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=chat,verified,tune,lock,schedule,face_3,auto_fix_high,spa,water_drop,sunny,accessibility_new,visibility,clinical_notes,menu,close" />
 
         <style>
             .material-symbols-outlined {
@@ -21,10 +21,14 @@
         @vite(['resources/css/app.css'])
     </head>
     <body>
+        @include('containers.header')
+
         <main class="">
             @include('containers.banner')
             @include('containers.about')
             @include('containers.treatments')
         </main>
+
+        <script src="{{ asset('js/app.js') }}"></script>
     </body>
 </html>
