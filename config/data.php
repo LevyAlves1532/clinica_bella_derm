@@ -197,4 +197,35 @@ return [
             ],
         ],
     ],
+
+    'faq' => [
+        'subtitle' => 'Perguntas frequentes',
+        'title' => 'Dúvidas sobre atendimento e protocolos',
+        'items' => [
+            [
+                'question' => 'Qual a faixa de investimento dos procedimentos?',
+                'answer' => 'Os procedimentos avulsos variam entre R$ 350 e R$ 1.200, enquanto planos personalizados combinados ficam entre R$ 1.800 e R$ 4.500. O valor exato é informado com transparência na avaliação presencial, sem surpresas.',
+            ],
+            [
+                'question' => 'Os procedimentos causam dor ou desconforto?',
+                'answer' => 'A equipe explica cada etapa antes do procedimento e utiliza técnicas para tornar a experiência confortável. O nível de sensibilidade pode variar de pessoa para pessoa.',
+            ],
+            [
+                'question' => 'Quanto tempo leva a recuperação após as sessões?',
+                'answer' => 'O tempo depende do protocolo realizado. Na avaliação, você recebe orientações individualizadas sobre cuidados e rotina após a sessão.',
+            ],
+            [
+                'question' => 'Quais são as formas de pagamento aceitas?',
+                'answer' => 'Consulte a equipe no momento do agendamento para conhecer as formas de pagamento disponíveis para cada procedimento ou plano.',
+            ],
+            [
+                'question' => 'Por que vocês não trabalham com “pacote fechado”?',
+                'answer' => 'Cada pele responde de uma forma. Por isso, o plano é acompanhado e ajustado conforme a evolução real, sem sessões desnecessárias.',
+            ],
+            [
+                'question' => 'Como funciona o agendamento via WhatsApp?',
+                'answer' => 'Envie uma mensagem para nossa equipe, conte brevemente o que você procura e receba as opções de horário para sua avaliação.',
+            ],
+        ],
+    ],
 ];

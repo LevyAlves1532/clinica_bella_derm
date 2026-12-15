@@ -30,6 +30,7 @@
             @include('containers.benefits')
             @include('containers.results')
             @include('containers.testimonials')
+            @include('containers.faq')
         </main>
     </body>
 </html>

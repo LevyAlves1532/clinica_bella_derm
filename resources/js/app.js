@@ -62,3 +62,18 @@ if (header && toggle && menu) {
 		}
 	});
 }
+
+document.querySelectorAll('[data-faq-section]').forEach((section) => {
+	section.querySelectorAll('[data-faq-trigger]').forEach((trigger) => {
+		trigger.addEventListener('click', () => {
+			const item = trigger.closest('[data-faq-item]');
+			const answer = item.querySelector('[data-faq-answer]');
+			const icon = item.querySelector('[data-faq-icon]');
+			const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+			trigger.setAttribute('aria-expanded', String(!isOpen));
+			answer.classList.toggle('hidden', isOpen);
+			icon.textContent = isOpen ? '+' : '×';
+		});
+	});
+});
