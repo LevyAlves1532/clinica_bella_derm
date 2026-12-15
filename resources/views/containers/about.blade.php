@@ -1,10 +1,26 @@
 <section class="bg-[#e4eceb]" aria-labelledby="about-title">
     <div class="mb-8 border-b border-primary/10 p-4 sm:px-8lg:px-12">
         <div class="mx-auto max-w-7xl grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <x-info-item icon="verified">Biomédica com CRM visível</x-info-item>
-            <x-info-item icon="tune">Protocolos 100% personalizados</x-info-item>
-            <x-info-item icon="lock">Ambiente climatizado e reservado</x-info-item>
-            <x-info-item icon="schedule">Agendamento em até 2h no WhatsApp</x-info-item>
+            @component('components.info-item', [
+                'icon' => 'verified',
+            ])
+                Biomédica com CRM visível
+            @endcomponent
+            @component('components.info-item', [
+                'icon' => 'tune',
+            ])
+                Protocolos 100% personalizados
+            @endcomponent
+            @component('components.info-item', [
+                'icon' => 'lock',
+            ])
+                Ambiente climatizado e reservado
+            @endcomponent
+            @component('components.info-item', [
+                'icon' => 'schedule',
+            ])
+                Agendamento em até 2h no WhatsApp
+            @endcomponent
         </div>
     </div>
 
@@ -30,8 +46,20 @@
                     <p class="mt-2 max-w-2xl text-xs leading-relaxed text-slate-600">Há 4 anos na Vila Madalena, nossa equipe reúne duas sócias especialistas, duas esteticistas e recepção dedicada para atender você com total privacidade.</p>
 
                     <div class="mt-6 grid gap-3 sm:grid-cols-2">
-                        <x-profile-card name="Dra. Camila Nogueira" role="Biomédica Esteta" registration="CRBM-1 48.219" description="Especialista em harmonização facial natural, bioestimuladores de colágeno e manejo clínico de melasma." />
-                        <x-profile-card name="Dra. Renata Vasconcelos" role="Fisioterapeuta" registration="CREFITO-3 214.890-F" description="Fisioterapeuta dermatofuncional focada em protocolos corporais, criolipólise, laser e saúde cutânea." />
+                        @component('components.profile-card', [
+                            'name' => 'Dra. Camila Nogueira',
+                            'role' => 'Biomédica Esteta',
+                            'registration' => 'CRBM-1 48.219',
+                            'description' => 'Especialista em harmonização facial natural, bioestimuladores de colágeno e manejo clínico de melasma.',
+                        ])
+                        @endcomponent
+                        @component('components.profile-card', [
+                            'name' => 'Dra. Renata Vasconcelos',
+                            'role' => 'Fisioterapeuta',
+                            'registration' => 'CREFITO-3 214.890-F',
+                            'description' => 'Fisioterapeuta dermatofuncional focada em protocolos corporais, criolipólise, laser e saúde cutânea.',
+                        ])
+                        @endcomponent
                     </div>
                 </div>
             </div>
