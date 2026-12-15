@@ -146,6 +146,9 @@ return [
     ],
 
     'results' => [
+        'subtitle' => 'Resultados reais',
+        'title' => 'Antes e Depois com foco em naturalidade',
+
         'items' => [
             [
                 'eyebrow' => 'Caso 01 · Protocolo melasma',

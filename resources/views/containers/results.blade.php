@@ -2,8 +2,12 @@
     <div class="mx-auto w-full max-w-7xl">
         <div class="flex items-end justify-between gap-6">
             <header>
-                <p class="text-[9px] font-semibold uppercase tracking-[0.16em] text-secondary">Resultados reais</p>
-                <h2 id="results-title" class="mt-3 font-display text-3xl leading-tight tracking-[-0.03em] text-primary sm:text-4xl">Antes e Depois com foco em naturalidade</h2>
+                <p class="text-[9px] font-semibold uppercase tracking-[0.16em] text-secondary">
+                    {{ config('data.results.subtitle') }}
+                </p>
+                <h2 id="results-title" class="mt-3 font-display text-3xl leading-tight tracking-[-0.03em] text-primary sm:text-4xl">
+                    {{ config('data.results.title') }}
+                </h2>
             </header>
             <div class="hidden gap-2 sm:flex">
                 <button type="button" class="grid size-9 place-items-center rounded-full border border-slate-300 text-primary transition-colors hover:bg-slate-100" data-carousel-prev aria-label="Resultado anterior">‹</button>
