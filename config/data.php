@@ -66,4 +66,54 @@ return [
             ],
         ],
     ],
+
+    'treatments' => [
+        'subtitle' => 'Nossos tratamentos',
+        'title' => 'Protocolos sob medida para rosto e corpo',
+        'description' => 'Procedimentos avulsos de R$ 350 a R$ 1.200 ou planos combinados de R$ 1.800 a R$ 4.500 definidos após avaliação presencial.',
+        'items' => [
+            [
+                'icon' => 'face_3',
+                'title' => 'Melasma e Acne',
+                'description' => 'Controle seguro de manchas e lesões inflamatórias com associação de ativos despigmentantes e fotoproteção clínica.',
+                'badge' => 'Carro-chefe',
+            ],
+            [
+                'icon' => 'auto_fix_high',
+                'title' => 'Harmonização Facial',
+                'description' => 'Toxina botulínica, preenchimento com ácido hialurônico e bioestimuladores preservando suas expressões naturais.',
+            ],
+            [
+                'icon' => 'spa',
+                'title' => 'Limpeza de Pele Profunda',
+                'description' => 'Higienização completa, extração delicada e máscara calmante para desobstruir poros e devolver viço imediato.',
+            ],
+            [
+                'icon' => 'water_drop',
+                'title' => 'Peelings Químicos',
+                'description' => 'Renovação celular controlada com ácidos selecionados para melhorar textura, poros dilatados e linhas finas.',
+            ],
+            [
+                'icon' => 'sunny',
+                'title' => 'Depilação a Laser',
+                'description' => 'Tecnologia com ponteira resfriada para remoção duradoura dos pelos com segurança para diversos fototipos.',
+            ],
+            [
+                'icon' => 'accessibility_new',
+                'title' => 'Criolipólise e Corporais',
+                'description' => 'Redução de gordura localizada, firmeza tissular e drenagem especializada em protocolos combinados.',
+            ],
+            [
+                'icon' => 'visibility',
+                'title' => 'Sobrancelhas e Micro',
+                'description' => 'Visagismo facial, design estratégico e micropigmentação fio a fio com aspecto leve e natural.',
+            ],
+            [
+                'icon' => 'clinical_notes',
+                'title' => 'Avaliação Diagnóstica',
+                'description' => 'Análise completa do histórico e necessidades da sua pele para indicar apenas o que realmente faz sentido.',
+                'featured' => true,
+            ],
+        ],
+    ],
 ];
