@@ -144,4 +144,30 @@ return [
             ],
         ],
     ],
+
+    'results' => [
+        'items' => [
+            [
+                'eyebrow' => 'Caso 01 · Protocolo melasma',
+                'title' => 'Clareamento progressivo e controle de recidiva',
+                'description' => 'Paciente de 39 anos submetida a protocolo combinado de peelings suaves, ativos domiciliares e fotoproteção orientada ao longo de 12 semanas.',
+                'imageBefore' => null,
+                'imageAfter' => null,
+            ],
+            [
+                'eyebrow' => 'Caso 02 · Protocolo facial',
+                'title' => 'Harmonia facial preservando a naturalidade',
+                'description' => 'Plano individualizado com acompanhamento clínico e técnicas combinadas para valorizar os traços da paciente.',
+                'imageBefore' => null,
+                'imageAfter' => null,
+            ],
+            [
+                'eyebrow' => 'Caso 03 · Protocolo corporal',
+                'title' => 'Cuidado contínuo e resultados consistentes',
+                'description' => 'Tratamento progressivo definido após avaliação, com rotina de cuidados e acompanhamento próximo da equipe.',
+                'imageBefore' => null,
+                'imageAfter' => null,
+            ],
+        ],
+    ],
 ];
