@@ -228,4 +228,33 @@ return [
             ],
         ],
     ],
+
+    'location' => [
+        'map_embed' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3550.3763058780173!2d-48.96588802467353!3d-27.14444797650959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94df411e7a47243b%3A0x37333e8a5fc5b77b!2sLT%20Developer!5e0!3m2!1spt-BR!2sbr!4v1797341436258!5m2!1spt-BR!2sbr',
+        'map_link' => null,
+        'details' => [
+            [
+                'icon' => 'location_on',
+                'title' => 'Endereço',
+                'details' => [
+                    'Rua Harmonia, 842, Conj. 32 – Vila Madalena, São Paulo / SP · CEP 05435-001',
+                ],
+            ],
+            [
+                'icon' => 'schedule',
+                'title' => 'Horário de funcionamento',
+                'details' => [
+                    'Segunda a Sexta: 08h30 às 19h30',
+                    'Sábado: 09h00 às 14h00',
+                ],
+            ],
+            [
+                'icon' => 'phone_in_talk',
+                'title' => 'WhatsApp da Recepção',
+                'details' => [
+                    '(11) 99482-3100',
+                ],
+            ],
+        ],
+    ],
 ];
