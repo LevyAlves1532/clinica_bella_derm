@@ -173,4 +173,28 @@ return [
             ],
         ],
     ],
+
+    'testimonials' => [
+        'subtitle' => 'Depoimentos',
+        'title' => 'O que dizem<br>nossas pacientes',
+        'text' => 'Avaliação média de 4.9 estrelas entre moradoras da região que buscam atendimento discreto e seguro.',
+
+        'items' => [
+            [
+                'quote' => 'Tinha receio de tentar mais um tratamento para melasma, mas a Dra. Camila montou um plano realista e sem empurrar pacote. Minha pele clareou muito.',
+                'name' => 'C. M., 42 anos',
+                'treatment' => 'Protocolo para Melasma',
+            ],
+            [
+                'quote' => 'Ambiente super reservado e silencioso. Fiz botox e bioestimulador e ninguém percebeu que fiz procedimento, só elogiaram meu rosto descansado.',
+                'name' => 'F. R., 36 anos',
+                'treatment' => 'Harmonização Facial',
+            ],
+            [
+                'quote' => 'Agendei pelo WhatsApp na hora do almoço e fui atendida no mesmo dia para avaliação. A limpeza de pele e o peeling deixaram minha pele outra.',
+                'name' => 'A. L., 29 anos',
+                'treatment' => 'Limpeza de Pele e Peeling',
+            ],
+        ],
+    ],
 ];

@@ -29,6 +29,7 @@
             @include('containers.treatments')
             @include('containers.benefits')
             @include('containers.results')
+            @include('containers.testimonials')
         </main>
     </body>
 </html>
