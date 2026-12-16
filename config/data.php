@@ -257,4 +257,13 @@ return [
             ],
         ],
     ],
+
+    'cta' => [
+        'title' => 'Pronta para cuidar da sua pele com quem entende?',
+        'description' => 'Converse com nossa equipe pelo WhatsApp e agende sua avaliação personalizada na Vila Madalena. Retorno em até 2 horas.',
+        'button' => [
+            'label' => 'Agendar avaliação pelo WhatsApp',
+            'href' => 'https://wa.me/5511994823100',
+        ],
+    ],
 ];

@@ -32,6 +32,7 @@
             @include('containers.testimonials')
             @include('containers.faq')
             @include('containers.location')
+            @include('containers.cta')
         </main>
     </body>
 </html>
