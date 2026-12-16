@@ -34,5 +34,7 @@
             @include('containers.location')
             @include('containers.cta')
         </main>
+
+        @include('containers.footer')
     </body>
 </html>
