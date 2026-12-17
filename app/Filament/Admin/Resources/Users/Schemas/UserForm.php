@@ -2,6 +2,8 @@
 
 namespace App\Filament\Admin\Resources\Users\Schemas;
 
+use App\Enums\RoleEnum;
+use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
@@ -22,6 +24,14 @@ class UserForm
                     ->required()
                     ->maxLength(255)
                     ->unique(ignoreRecord: true),
+                Select::make('role')
+                    ->label('Cargo')
+                    ->options(collect(RoleEnum::cases())->mapWithKeys(
+                        fn (RoleEnum $role): array => [$role->value => $role->label()]
+                    )->all())
+                    ->default(RoleEnum::SUBSCRIBER->value)
+                    ->required()
+                    ->native(false),
                 TextInput::make('password')
                     ->label('Senha')
                     ->password()
@@ -35,7 +45,8 @@ class UserForm
                     ->password()
                     ->revealable()
                     ->required(fn (string $operation): bool => $operation === 'create')
-                    ->dehydrated(false),
+                    ->dehydrated(false)
+                    ->columnSpan(2),
             ]);
     }
 }

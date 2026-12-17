@@ -2,6 +2,7 @@
 
 namespace App\Filament\Admin\Resources\Users\Schemas;
 
+use App\Enums\RoleEnum;
 use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Schema;
 
@@ -19,6 +20,11 @@ class UserInfolist
                     ->icon('heroicon-o-envelope')
                     ->copyable()
                     ->copyMessage('E-mail copiado'),
+                TextEntry::make('role')
+                    ->label('Cargo')
+                    ->badge()
+                    ->formatStateUsing(fn (RoleEnum $state): string => $state->label())
+                    ->icon('heroicon-o-shield-check'),
                 TextEntry::make('created_at')
                     ->label('Cadastrado em')
                     ->dateTime('d/m/Y H:i')

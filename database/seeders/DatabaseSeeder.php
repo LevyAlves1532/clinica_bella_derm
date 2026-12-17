@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Enums\RoleEnum;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -23,10 +24,11 @@ class DatabaseSeeder extends Seeder
         // ]);
 
         User::firstOrCreate([
-            'email' => 'admin@belladerm.com.br'
+            'email' => 'admin@belladerm.com.br',
         ], [
             'name' => 'Admin',
             'password' => 'Blldrm1231#',
+            'role' => RoleEnum::ADMIN,
         ]);
     }
 }

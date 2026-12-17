@@ -3,6 +3,8 @@
 namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
+
+use App\Enums\RoleEnum;
 use Database\Factories\UserFactory;
 use Filament\Models\Contracts\FilamentUser;
 use Filament\Panel;
@@ -12,7 +14,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
-#[Fillable(['name', 'email', 'password'])]
+#[Fillable(['name', 'email', 'password', 'role'])]
 // #[Hidden(['password', 'remember_token'])]
 #[Hidden(['password'])]
 class User extends Authenticatable implements FilamentUser
@@ -30,11 +32,17 @@ class User extends Authenticatable implements FilamentUser
         return [
             // 'email_verified_at' => 'datetime',
             'password' => 'hashed',
+            'role' => RoleEnum::class,
         ];
     }
 
     public function canAccessPanel(Panel $panel): bool
     {
-        return true;
+        return $this->role->value <= RoleEnum::SUBSCRIBER->value;
+    }
+
+    public function minRoleRequired(RoleEnum $role): bool
+    {
+        return $this->role->value <= $role->value;
     }
 }
