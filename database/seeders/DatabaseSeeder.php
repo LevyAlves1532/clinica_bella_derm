@@ -3,6 +3,9 @@
 namespace Database\Seeders;
 
 use App\Enums\RoleEnum;
+use App\Filament\Admin\Pages\Content\AboutPage;
+use App\Filament\Admin\Pages\Content\HeroPage;
+use App\Models\Data;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -29,6 +32,18 @@ class DatabaseSeeder extends Seeder
             'name' => 'Admin',
             'password' => 'Blldrm1231#',
             'role' => RoleEnum::ADMIN,
+        ]);
+
+        Data::firstOrCreate([
+            'key' => HeroPage::$KEY,
+        ], [
+            'body' => config('data.banner'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => AboutPage::$KEY,
+        ], [
+            'body' => config('data.about'),
         ]);
     }
 }

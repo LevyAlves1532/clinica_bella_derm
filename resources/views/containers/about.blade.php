@@ -1,9 +1,9 @@
 <section id="sobre" class="bg-[#e4eceb]" aria-labelledby="about-title">
     <div id="diferenciais" class="mb-8 border-b border-primary/10 p-4 sm:px-8lg:px-12">
         <div class="mx-auto max-w-7xl grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            @foreach (config('data.about.infos') as $info)
+            @foreach ($about['infos'] as $key => $info)
                 @component('components.info-item', [
-                    'icon' => $info['icon'],
+                    'icon' => config('data.about.infos.' . $key . '.icon'),
                 ])
                     {{ $info['label'] }}
                 @endcomponent
@@ -16,9 +16,9 @@
             <div class="grid items-center gap-10 lg:grid-cols-[minmax(320px,1fr)_minmax(0,1.55fr)] lg:gap-16">
                 <div class="relative mx-auto min-h-80 w-full max-w-xl sm:min-h-104">
                     <div class="absolute left-0 top-0 h-[78%] w-[62%] rounded-md border-2 border-white bg-[#c9c0b4] shadow-sm">
-                        @if (!empty(config('data.about.images.first')))
+                        @if (!empty($about['images']['first']))
                             <img
-                                src="{{ asset(config('data.about.images.first')) }}"
+                                src="{{ asset('storage/' . $about['images']['first']) }}"
                                 alt="Equipe por trás da Clínica Bella Derm"
                                 class="h-full w-full object-cover"
                             />
@@ -27,9 +27,9 @@
                         @endif
                     </div>
                     <div class="absolute bottom-0 right-0 h-[62%] w-[54%] rounded-md border-2 border-white bg-[#b9c1bd] shadow-lg">
-                        @if (!empty(config('data.about.images.first')))
+                        @if (!empty($about['images']['second']))
                             <img
-                                src="{{ asset(config('data.about.images.second')) }}"
+                                src="{{ asset('storage/' . $about['images']['second']) }}"
                                 alt="Doutora realizando o procedimento"
                                 class="h-full w-full object-cover"
                             />
@@ -41,20 +41,20 @@
 
                 <div>
                     <p class="text-[9px] font-semibold uppercase tracking-[0.16em] text-secondary">
-                        {{ config('data.about.subtitle') }}
+                        {{ $about['subtitle'] }}
                     </p>
                     <h2 id="about-title" class="mt-2 max-w-2xl font-display text-3xl leading-[1.05] tracking-[-0.035em] text-primary sm:text-4xl lg:text-5xl">
-                        {!! config('data.about.title') !!}
+                        {!! $about['title'] !!}
                     </h2>
                     <p class="mt-3 max-w-2xl text-xs leading-relaxed text-primary/85 sm:text-sm">
-                        {{ config('data.about.texts.first') }}
+                        {{ $about['texts']['first'] }}
                     </p>
                     <p class="mt-2 max-w-2xl text-xs leading-relaxed text-slate-600">
-                        {{ config('data.about.texts.second') }}
+                        {{ $about['texts']['second'] }}
                     </p>
 
                     <div class="mt-6 grid gap-3 sm:grid-cols-2">
-                        @foreach (config('data.about.doctors') as $doctor)
+                        @foreach ($about['doctors'] as $doctor)
                             @component('components.profile-card', $doctor)
                             @endcomponent
                         @endforeach

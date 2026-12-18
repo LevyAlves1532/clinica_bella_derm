@@ -36,9 +36,8 @@ class HeroPage extends Page implements HasSchemas
 
     public function mount(): void
     {
-        $data = Data::where(['key' => self::$KEY])->first();
-        $content = $data?->toArray();
-        $this->form->fill(is_array($content) ? $content['body'] : []);
+        $data = Data::query()->where('key', self::$KEY)->first();
+        $this->form->fill($data?->body ?? config('data.banner'));
     }
 
     public function form(Schema $schema): Schema

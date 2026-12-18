@@ -21,19 +21,19 @@ return [
 
     'about' => [
         'infos' => [
-            [
+            'first' => [
                 'label' => 'Biomédica com CRM visível',
                 'icon' => 'verified',
             ],
-            [
+            'second' => [
                 'label' => 'Protocolos 100% personalizados',
                 'icon' => 'tune',
             ],
-            [
+            'third' => [
                 'label' => 'Ambiente climatizado e reservado',
                 'icon' => 'lock',
             ],
-            [
+            'fourth' => [
                 'label' => 'Agendamento em até 2h no WhatsApp',
                 'icon' => 'schedule',
             ],
@@ -44,8 +44,8 @@ return [
             'second' => null,
         ],
 
-        'subtitle' => 'Sobre a Belle Vie',
-        'title' => 'Ciência, discrição e<br> acolhimento em cada <em class="text-secondary">detalhe.</em>',
+        'subtitle' => 'Sobre a Bella Derm',
+        'title' => 'Ciência, discrição e acolhimento em cada detalhe.',
         'texts' => [
             'first' => 'Nossa missão é oferecer estética avançada ética e individualizada, unindo rigor técnico e sensibilidade para entregar resultados naturais sem pressa e sem fórmulas prontas.',
             'second' => 'Há 4 anos na Vila Madalena, nossa equipe reúne duas sócias especialistas, duas esteticistas e recepção dedicada para atender você com total privacidade.',
