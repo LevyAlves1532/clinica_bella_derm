@@ -3,9 +3,9 @@
 return [
     'banner' => [
         'tag' => 'Vila Madalena, SP · 4 anos de excelência',
-        'title' => 'Sua pele nas mãos<br> de <em class="text-secondary">especialistas</em>',
+        'title' => 'Sua pele nas mãos de especialistas',
         'text' => 'Protocolos personalizados conduzidos por biomédica esteta e fisioterapeuta dermatofuncional com registros ativos. Atendimento reservado, sem pacotes fechados e retorno via WhatsApp em até 2 horas.',
-        'button' => [
+        'buttons' => [
             'first' => [
                 'icon' => 'chat',
                 'label' => 'Agendar avaliação',

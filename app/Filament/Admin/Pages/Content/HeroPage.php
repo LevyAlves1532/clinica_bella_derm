@@ -30,7 +30,7 @@ class HeroPage extends Page implements HasSchemas
 
     protected static ?string $title = 'Conteúdo do Banner';
 
-    protected static string $KEY = 'hero';
+    public static string $KEY = 'hero';
 
     public ?array $data = [];
 
@@ -60,9 +60,9 @@ class HeroPage extends Page implements HasSchemas
                                 Section::make()
                                     ->columns(2)
                                     ->components([
-                                        TextInput::make('buttons.first')
+                                        TextInput::make('buttons.first.label')
                                             ->label('Rótulo do Botão Principal:'),
-                                        TextInput::make('buttons.second')
+                                        TextInput::make('buttons.second.label')
                                             ->label('Rótulo do Botão Secundário:'),
                                     ]),
                             ]),
