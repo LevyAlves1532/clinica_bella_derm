@@ -119,7 +119,7 @@ return [
 
     'benefits' => [
         'subtitle' => 'Por que a Bella Derm',
-        'title' => 'Segurança clínica e<br>atenção em cada etapa',
+        'title' => 'Segurança clínica e atenção em cada etapa',
 
         'items' => [
             [

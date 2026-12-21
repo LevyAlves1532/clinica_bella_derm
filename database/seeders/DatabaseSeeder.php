@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use App\Enums\RoleEnum;
 use App\Filament\Admin\Pages\Content\AboutPage;
+use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Models\Data;
 use App\Models\User;
@@ -44,6 +45,12 @@ class DatabaseSeeder extends Seeder
             'key' => AboutPage::$KEY,
         ], [
             'body' => config('data.about'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => BenefitsPage::$KEY,
+        ], [
+            'body' => config('data.benefits'),
         ]);
     }
 }
