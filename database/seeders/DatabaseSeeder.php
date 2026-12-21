@@ -6,6 +6,7 @@ use App\Enums\RoleEnum;
 use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
+use App\Filament\Admin\Pages\Content\ResultsPage;
 use App\Models\Data;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
@@ -51,6 +52,12 @@ class DatabaseSeeder extends Seeder
             'key' => BenefitsPage::$KEY,
         ], [
             'body' => config('data.benefits'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => ResultsPage::$KEY,
+        ], [
+            'body' => config('data.results'),
         ]);
     }
 }
