@@ -7,6 +7,7 @@ use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\FaqPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
+use App\Filament\Admin\Pages\Content\LocationPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
 use App\Filament\Admin\Pages\Content\TestimonialsPage;
 use App\Models\Data;
@@ -72,6 +73,12 @@ class DatabaseSeeder extends Seeder
             'key' => FaqPage::$KEY,
         ], [
             'body' => config('data.faq'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => LocationPage::$KEY,
+        ], [
+            'body' => config('data.location'),
         ]);
     }
 }

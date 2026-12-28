@@ -1,6 +1,6 @@
 @php
-    $mapEmbed = config('data.location.map_embed');
-    $mapLink = config('data.location.map_link');
+    $mapEmbed = $location['map_embed'] ?? null;
+    $mapLink = $location['map_link'] ?? null;
 @endphp
 
 <section id="localizacao" class="bg-[#fbfaf9] px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20" aria-labelledby="location-title">
@@ -53,7 +53,7 @@
             </header>
 
             <div class="grid gap-5">
-                @foreach (config('data.location.details') as $detail)
+                @foreach ($location['details'] as $detail)
                     @component('components.location-detail', $detail)
                     @endcomponent
                 @endforeach

@@ -4,6 +4,7 @@ use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\FaqPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
+use App\Filament\Admin\Pages\Content\LocationPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
 use App\Filament\Admin\Pages\Content\TestimonialsPage;
 use App\Models\Data;
@@ -16,6 +17,7 @@ Route::get('/', function () {
     $results = Data::where('key', ResultsPage::$KEY)->first();
     $testimonials = Data::where('key', TestimonialsPage::$KEY)->first();
     $faq = Data::where('key', FaqPage::$KEY)->first();
+    $location = Data::where('key', LocationPage::$KEY)->first();
 
     $data = [];
 
@@ -42,6 +44,10 @@ Route::get('/', function () {
     $data['faq'] = $faq
         ? $faq->body
         : config('data.faq');
+
+    $data['location'] = $location
+        ? $location->body
+        : config('data.location');
 
     return view('home', $data);
 });
