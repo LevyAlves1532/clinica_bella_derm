@@ -4,6 +4,7 @@ use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
+use App\Filament\Admin\Pages\Content\TestimonialsPage;
 use App\Models\Data;
 use Illuminate\Support\Facades\Route;
 
@@ -12,6 +13,7 @@ Route::get('/', function () {
     $about = Data::where('key', AboutPage::$KEY)->first();
     $benefits = Data::where('key', BenefitsPage::$KEY)->first();
     $results = Data::where('key', ResultsPage::$KEY)->first();
+    $testimonials = Data::where('key', TestimonialsPage::$KEY)->first();
 
     $data = [];
 
@@ -30,6 +32,10 @@ Route::get('/', function () {
     $data['results'] = $results
         ? $results->body
         : config('data.results');
+
+    $data['testimonials'] = $testimonials
+        ? $testimonials->body
+        : config('data.testimonials');
 
     return view('home', $data);
 });

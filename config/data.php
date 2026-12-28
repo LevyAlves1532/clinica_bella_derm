@@ -176,7 +176,7 @@ return [
 
     'testimonials' => [
         'subtitle' => 'Depoimentos',
-        'title' => 'O que dizem<br>nossas pacientes',
+        'title' => 'O que dizem nossas pacientes',
         'text' => 'Avaliação média de 4.9 estrelas entre moradoras da região que buscam atendimento discreto e seguro.',
 
         'items' => [

@@ -3,18 +3,18 @@
         <div class="grid gap-8 lg:grid-cols-[minmax(220px,0.85fr)_minmax(0,2.15fr)] lg:items-center lg:gap-12">
             <header class="max-w-xs">
                 <p class="text-[9px] font-semibold uppercase tracking-[0.16em] text-secondary">
-                    {{ config('data.testimonials.subtitle') }}
+                    {{ $testimonials['subtitle'] }}
                 </p>
-                <h2 id="testimonials-title" class="mt-3 font-display text-3xl leading-[1.05] tracking-[-0.03em] text-primary sm:text-4xl">
-                    {!! config('data.testimonials.title') !!}
+                <h2 id="testimonials-title" class="max-w-72 w-full mt-3 font-display text-3xl leading-[1.05] tracking-[-0.03em] text-primary sm:text-4xl">
+                    {!! $testimonials['title'] !!}
                 </h2>
                 <p class="mt-4 text-xs leading-relaxed text-slate-600">
-                    {{ config('data.testimonials.text') }}
+                    {{ $testimonials['text'] }}
                 </p>
             </header>
 
             <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-                @foreach (config('data.testimonials.items') as $testimonial)
+                @foreach ($testimonials['items'] as $testimonial)
                     @component('components.testimonial-card', $testimonial)
                     @endcomponent
                 @endforeach

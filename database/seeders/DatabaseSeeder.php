@@ -7,6 +7,7 @@ use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
+use App\Filament\Admin\Pages\Content\TestimonialsPage;
 use App\Models\Data;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
@@ -58,6 +59,12 @@ class DatabaseSeeder extends Seeder
             'key' => ResultsPage::$KEY,
         ], [
             'body' => config('data.results'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => TestimonialsPage::$KEY,
+        ], [
+            'body' => config('data.testimonials'),
         ]);
     }
 }
