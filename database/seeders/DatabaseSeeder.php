@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Enums\RoleEnum;
 use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
+use App\Filament\Admin\Pages\Content\FaqPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
 use App\Filament\Admin\Pages\Content\TestimonialsPage;
@@ -65,6 +66,12 @@ class DatabaseSeeder extends Seeder
             'key' => TestimonialsPage::$KEY,
         ], [
             'body' => config('data.testimonials'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => FaqPage::$KEY,
+        ], [
+            'body' => config('data.faq'),
         ]);
     }
 }
