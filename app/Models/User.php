@@ -38,7 +38,7 @@ class User extends Authenticatable implements FilamentUser
 
     public function canAccessPanel(Panel $panel): bool
     {
-        return $this->role->value <= RoleEnum::SUBSCRIBER->value;
+        return $this->minRoleRequired(RoleEnum::COLLABORATOR);
     }
 
     public function minRoleRequired(RoleEnum $role): bool
