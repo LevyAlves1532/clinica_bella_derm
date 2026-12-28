@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Enums\RoleEnum;
 use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
+use App\Filament\Admin\Pages\Content\CtaPage;
 use App\Filament\Admin\Pages\Content\FaqPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Filament\Admin\Pages\Content\LocationPage;
@@ -79,6 +80,12 @@ class DatabaseSeeder extends Seeder
             'key' => LocationPage::$KEY,
         ], [
             'body' => config('data.location'),
+        ]);
+
+        Data::firstOrCreate([
+            'key' => CtaPage::$KEY,
+        ], [
+            'body' => config('data.cta'),
         ]);
     }
 }

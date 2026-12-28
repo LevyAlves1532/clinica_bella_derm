@@ -2,6 +2,7 @@
 
 use App\Filament\Admin\Pages\Content\AboutPage;
 use App\Filament\Admin\Pages\Content\BenefitsPage;
+use App\Filament\Admin\Pages\Content\CtaPage;
 use App\Filament\Admin\Pages\Content\FaqPage;
 use App\Filament\Admin\Pages\Content\HeroPage;
 use App\Filament\Admin\Pages\Content\LocationPage;
@@ -18,6 +19,7 @@ Route::get('/', function () {
     $testimonials = Data::where('key', TestimonialsPage::$KEY)->first();
     $faq = Data::where('key', FaqPage::$KEY)->first();
     $location = Data::where('key', LocationPage::$KEY)->first();
+    $cta = Data::where('key', CtaPage::$KEY)->first();
 
     $data = [];
 
@@ -48,6 +50,10 @@ Route::get('/', function () {
     $data['location'] = $location
         ? $location->body
         : config('data.location');
+
+    $data['cta'] = $cta
+        ? $cta->body
+        : config('data.cta');
 
     return view('home', $data);
 });
