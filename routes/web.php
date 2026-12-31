@@ -9,6 +9,7 @@ use App\Filament\Admin\Pages\Content\LocationPage;
 use App\Filament\Admin\Pages\Content\ResultsPage;
 use App\Filament\Admin\Pages\Content\TestimonialsPage;
 use App\Models\Data;
+use App\Models\Procedure;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -20,6 +21,12 @@ Route::get('/', function () {
     $faq = Data::where('key', FaqPage::$KEY)->first();
     $location = Data::where('key', LocationPage::$KEY)->first();
     $cta = Data::where('key', CtaPage::$KEY)->first();
+    $procedures = Procedure::query()
+        ->with('category')
+        ->where('status', 0)
+        ->orderByDesc('is_emphasis')
+        ->orderBy('name')
+        ->get();
 
     $data = [];
 
@@ -54,6 +61,8 @@ Route::get('/', function () {
     $data['cta'] = $cta
         ? $cta->body
         : config('data.cta');
+
+    $data['procedures'] = $procedures;
 
     return view('home', $data);
 });

@@ -6,11 +6,23 @@
             <p class="mt-2 text-xs leading-relaxed text-slate-500 sm:text-sm">{{ config('data.treatments.description') }}</p>
         </header>
 
-        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            @foreach (config('data.treatments.items') as $treatment)
-                @component('components.treatment-card', $treatment)
-                @endcomponent
-            @endforeach
-        </div>
+        @if ($procedures->isEmpty())
+            <div class="mt-8 rounded-md border border-dashed border-slate-300 bg-white px-6 py-10 text-center text-sm text-slate-500">
+                Nenhum procedimento registrado no momento.
+            </div>
+        @else
+            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                @foreach ($procedures as $procedure)
+                    @component('components.treatment-card', [
+                        'icon' => $procedure->icon,
+                        'title' => $procedure->name,
+                        'description' => $procedure->short_description,
+                        'badge' => $procedure->is_emphasis ? 'Carro-chefe' : null,
+                        'featured' => $procedure->is_emphasis,
+                    ])
+                    @endcomponent
+                @endforeach
+            </div>
+        @endif
     </div>
 </section>

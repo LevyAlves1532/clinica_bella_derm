@@ -26,7 +26,11 @@ class ProcedureForm
                     ->native(false),
                 IconPicker::make('icon')
                     ->label('Ícone')
-                    ->sets(['heroicons', 'material-symbols'])
+                    ->sets([
+                        'heroicons',
+                        'lucide',
+                        'icon-picker-icons',
+                    ])
                     ->required(),
                 TextInput::make('name')
                     ->label('Nome')

@@ -87,5 +87,9 @@ class DatabaseSeeder extends Seeder
         ], [
             'body' => config('data.cta'),
         ]);
+
+        $this->call([
+            ProcedureSeeder::class,
+        ]);
     }
 }

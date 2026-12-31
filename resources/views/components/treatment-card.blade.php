@@ -12,7 +12,7 @@
 
 <article {{ $attributes->merge(['class' => "group flex min-h-56 flex-col rounded-md border border-slate-300 p-4 transition-shadow hover:shadow-md $backgroundClass"]) }}>
     <div class="flex items-start justify-between gap-3">
-        <span class="material-symbols-outlined text-xl text-secondary" aria-hidden="true">{{ $icon }}</span>
+        <x-dynamic-component :component="$icon" class="size-5 text-secondary" aria-hidden="true" />
         @if ($badge)
             <span class="rounded-full bg-[#f6e7e1] px-2 py-1 text-[8px] font-semibold text-secondary">{{ $badge }}</span>
         @endif
