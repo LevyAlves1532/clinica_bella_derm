@@ -2,6 +2,7 @@
 
 namespace App\Filament\Admin\Resources\Procedures\Schemas;
 
+use App\Enums\RoleEnum;
 use App\Enums\StatusEnum;
 use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Select;
@@ -36,6 +37,7 @@ class ProcedureForm
                     ->label('Nome')
                     ->required()
                     ->maxLength(255)
+                    ->columnSpan(fn () => !Auth::user()->minRoleRequired(RoleEnum::AUTHOR) ? 2 : 1)
                     ->autofocus(),
                 Select::make('status')
                     ->label('Status')
@@ -44,7 +46,8 @@ class ProcedureForm
                     )->all())
                     ->default(StatusEnum::SKETCH->value)
                     ->required()
-                    ->native(false),
+                    ->native(false)
+                    ->hidden(fn () => !Auth::user()->minRoleRequired(RoleEnum::AUTHOR)),
                 Textarea::make('short_description')
                     ->label('Descrição curta')
                     ->required()
